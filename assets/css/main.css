@@ -2312,6 +2312,10 @@ input, select, textarea {
 		background-image: url("images/overlay.png"), url("../../images/board/alex-thomas.webp");
 	}
 
+	#alex-p {
+		background-image: url("images/overlay.png"), url("../../images/board/alex-p-cropped.png");
+	}
+
 	#dane {
 		background: url("images/overlay.png"), url("../../images/dane_crop.png");
 		background-size: 256px 256px, cover;
